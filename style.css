@@ -128,7 +128,7 @@ ul, ol { padding: 0; list-style: none; }
   grid-template-columns: 10ch 1fr;
 }
 .projects li { grid-template-columns: 20ch 1fr; }
-.projects li + li, .timeline li + li { margin-top: var(--l); }
+.pubs li + li, .projects li + li, .timeline li + li { margin-top: var(--l); }
 .timeline time { color: var(--muted); }
 .timeline h3 { font-weight: 400; }
 .timeline h3 + p { color: var(--muted); }
