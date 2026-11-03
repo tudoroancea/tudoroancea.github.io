@@ -92,7 +92,8 @@ header img {
 .contact {
   display: grid;
   margin-top: var(--l);
-  grid-template-columns: 10ch 1fr;
+  grid-template-columns: max-content 1fr;
+  column-gap: 2ch;
 }
 .contact dt { color: var(--muted); }
 
@@ -145,6 +146,7 @@ footer {
   body { padding-top: calc(2 * var(--l)); }
   header { grid-template-columns: 1fr; }
   header img { width: calc(6 * var(--l)); order: -1; margin: 0 0 var(--l); }
+  .contact { column-gap: 1ch; }
   .projects li, .timeline li { grid-template-columns: 1fr; }
   .projects .lang { display: inline; margin-left: 2ch; }
   .banner { margin-top: calc(-2 * var(--l)); }
